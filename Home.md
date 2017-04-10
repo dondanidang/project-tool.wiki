@@ -1,1 +1,1 @@
-### ([NodeBB] (https://github.com/NodeBB/NodeBB))
+### [Node BB](https://github.com/NodeBB/NodeBB)
