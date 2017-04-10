@@ -1,1 +1,1 @@
-### [Node BB](https://github.com/NodeBB/NodeBB)
+Welcome to my wiki
