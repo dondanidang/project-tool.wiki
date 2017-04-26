@@ -1,3 +1,4 @@
 #### Chat
 * [**React frontend**](https://github.com/FaridSafi/react-native-gifted-chat) - react-native-gifted-chat
 * [**React Socket-io**](https://github.com/vinnyoodles/react-native-socket-io-example) - react-native-socket-io-example
+* [**DB Modeling**](http://www.vertabelo.com/blog/technical-articles/database-model-for-a-messaging-system)
