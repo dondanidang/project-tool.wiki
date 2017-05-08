@@ -9,3 +9,4 @@
 * #### Data Systems
  1. ##### Books
     * ###### [Designing data intensive application](https://www.goodreads.com/book/show/23463279-designing-data-intensive-applications?ac=1&from_search=true)
+ 2. ##### [Installation guide](https://github.com/bitemyapp/learnhaskell)
