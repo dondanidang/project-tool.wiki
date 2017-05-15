@@ -1,2 +1,2 @@
-* [MATRIX.ORG](http://matrix.org/) --> modern version of jabber
-* [DEEPSTREAM.IO](deepstream.io) --> quick and scalable realtime server 
+* # [MATRIX.ORG](http://matrix.org/) Modern version of jabber
+* # [DEEPSTREAM.IO](deepstream.io)  Quick and scalable realtime server 
