@@ -12,3 +12,5 @@ Every change in the db is constraint by 3 dimensions:
       * adapting access code
       * Eliminating test data
 2. An automate working environment. E.g Container like [docker](https://www.docker.com/) work well.
+   * Must briing db instance(Mysql)
+   * Optional: node
