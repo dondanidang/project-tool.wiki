@@ -1,0 +1,7 @@
+# Application Binary Interface (ABI)!
+#### 1. [Application Binary Interface (ABI)!](http://shawntabrizi.com/crypto/ethereum-token-contract-abi-web3-erc-20-human-standard-tokens/)
+
+# Creation of tokens
+#### 1. [How To Create Your Own Ethereum Token In An Hour (ERC20 + Verified)](https://steemit.com/ethereum/@maxnachamkin/how-to-create-your-own-ethereum-token-in-an-hour-erc20-verified)
+# Transaction
+#### 1. [Transferring ERC20 tokens from account using web3](https://github.com/ethereum/web3.js/issues/1151)
