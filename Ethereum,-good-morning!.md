@@ -11,4 +11,4 @@
    #### 1. 
 
 # Tutorial
-   #### 1. [Hello world](http://shawntabrizi.com/crypto/ethereum-web3-js-hello-world-get-eth-balance-ethereum-address/)
+   #### 1. [Hello world using infuria network](http://shawntabrizi.com/crypto/ethereum-web3-js-hello-world-get-eth-balance-ethereum-address/)
