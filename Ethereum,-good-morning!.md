@@ -1,0 +1,7 @@
+# Setup
+   #### 1. Local blockchain with [ganache/ganache-cli](https://github.com/trufflesuite/ganache)
+   #### 2. Testing wallet with [metamask](https://metamask.io)
+
+# Development
+   #### 1. Accessing ethereum blockchain with [web3js](https://github.com/ethereum/web3.js/)
+   #### 2. Writing smart contract with [truffle framework](https://github.com/trufflesuite/truffle)
