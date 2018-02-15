@@ -8,7 +8,9 @@
    #### 2. Writing smart contract with [truffle framework](https://github.com/trufflesuite/truffle)
 
 # Education
-   #### 1. 
+   #### 1. [Ethereum development resources list](https://www.reddit.com/r/ethdev/comments/5s9avy/the_big_ethereum_development_resources_list/)
 
 # Tutorial
    #### 1. [Hello world using infura network](http://shawntabrizi.com/crypto/ethereum-web3-js-hello-world-get-eth-balance-ethereum-address/)
+
+# 
