@@ -9,6 +9,13 @@
    #### 1. [Transferring ERC20 tokens from account using web3](https://github.com/ethereum/web3.js/issues/1151)
 
 
+# Tutorial
+   ### How To Launch Your Own Production-ready Cryptocurrency
+      #### 1.[How to Issue Your Own Cryptocurrency with the ERC-20 Ethereum Token Standard](https://www.pubnub.com/blog/issue-own-cryptocurrency-erc-20-ethereum-token-standard-with-truffle-part-1/)
+      #### 2. [Testing and Deploying an Ethereum Token](https://www.pubnub.com/blog/testing-and-deploying-an-ethereum-token-part-2/)
+      #### 3. [How To Launch Your Own Crowdsalable Cryptocurrency](https://www.pubnub.com/blog/how-to-launch-your-own-crowdsalable-cryptocurrency-part-3/)
+
+
 # Developement tool 
    #### 1. [ERC20Token ready for test](https://github.com/uzyn/ERC20-TST)
    #### 2. [erc20Token smart contract](https://erc20token.sonnguyen.ws)
