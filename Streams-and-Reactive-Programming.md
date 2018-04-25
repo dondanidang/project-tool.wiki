@@ -1,5 +1,5 @@
 # Development
-   #### 1. [Reactive programming on node with RxJ] (http://reactivex.io/rxjs/)
+   #### 1. [Reactive programming on node with RxJ](http://reactivex.io/rxjs/)
 
 # Education
    #### 1. [Top-down with RxJS Explorer](https://github.com/cedricss/reactive.how/)
