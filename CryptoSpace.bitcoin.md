@@ -8,5 +8,5 @@
    #### 1. Accessing Bitcoin blockchain (Missing)
 
 # Education
-
+   #### 1. [ Important fact about bitcoin ](https://medium.com/bitcraft/42-technical-facts-about-bitcoin-dd89dab497e5)
 # Tutorial
