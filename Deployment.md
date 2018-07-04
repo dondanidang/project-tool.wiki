@@ -1,1 +1,3 @@
-* [deployHQ](https://www.deployhq.com/)
+* [DeployHQ](https://www.deployhq.com/)
+* [Codebase](https://www.codebasehq.com)
+* [Beanstalk][https://beanstalkapp.com]
