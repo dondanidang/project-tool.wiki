@@ -1,0 +1,1 @@
+[estimateGas(): gas required exceeds allowance or always failing transaction](https://medium.com/@suyash_38073/go-ethereum-mistakes-and-solutions-854c172ebfcb)
