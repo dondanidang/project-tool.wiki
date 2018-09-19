@@ -1,0 +1,1 @@
+[ Redux-persist good intro ](https://blog.reactnativecoach.com/the-definitive-guide-to-redux-persist-84738167975)
