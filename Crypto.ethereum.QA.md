@@ -1,0 +1,1 @@
+[ Comparison of the different testnets ](https://ethereum.stackexchange.com/questions/27048/comparison-of-the-different-testnets)
