@@ -9,4 +9,4 @@
    * From here continue with the instruction in the post above
 
 # Getting free tokens
-  **[ ChainLink ](https://ropsten.chain.link)**
+  **[ ChainLink ](https://ropsten.chain.link)** --- [docs](https://docs.chain.link/docs/getting-started)
