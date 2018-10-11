@@ -9,10 +9,4 @@
    * From here continue with the instruction in the post above
 
 # Getting free tokens
-  Using **etherscan.io**, do the following steps:
-  * Go to etherscan.io
-  * Select network
-  * Search for token
-  * Click on contract address link
-  * Go to the write contract tab
-  * Connect it to **Metamask** account that contains ethers
+  **[ ChainLink ](https://ropsten.chain.link)**
